@@ -1,0 +1,8 @@
+---
+   - name: deploy jar file
+     hosts: localhost
+     tasks: 
+     - name: Copy Jar file
+       copy:
+        src: target/prgm8-1.0-SNAPSHOT.jar
+        dest: /home/sudha/prgm8-1.0-SNAPSHOT.jar
